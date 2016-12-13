@@ -8,7 +8,7 @@
 
 once you've been added to the repository as a contributor you can log in (and never have to think about GitHub anymore, that's behind the scenes) – we are using a services called [prose.io](prose.io) for this
 
-go here –> [prose.io/#swat-ds/ds.swarthmore.edu](https://prose.io/#swat-ds/ds.swarthmore.edu)
+go here –> [prose.io/#swat-ds/ds.swarthmore.edu](http://prose.io/#swat-ds/ds.swarthmore.edu)
 - you will prompted to login with your GitHub credentials
 - note that if you see a green power button icon, bottom right – you aren't logged in yet
 
