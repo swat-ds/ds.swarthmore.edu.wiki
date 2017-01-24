@@ -18,7 +18,7 @@ go here –> [prose.io/#swat-ds/ds.swarthmore.edu](http://prose.io/#swat-ds/ds.s
 
 **second /** name your file in the field that appears under `swat-ds/ds.swarthmore.edu` – it may not seem editable but you can, promise
 
-**third /** set the options for your post by clicking on the hexagram looking icon from the right sidebar menu
+**third /** set the options for your post by clicking on the third icon from the right sidebar menu
 options are:
 - **tags**: whether you want to group posts by any tags, this is also where to add the sticky tag if you want a post to appear at the top of a column
 - **published**: keep unchecked until you've tested how it looks (see below)
