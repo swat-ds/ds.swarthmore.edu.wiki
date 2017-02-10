@@ -39,6 +39,6 @@ options are:
 
 **second /** login to the pop-up window
 
-**third /** when ready to publish, go back to your post on [prose.io/#swat-ds/ds.swarthmore.edu](http://prose.io/#swat-ds/ds.swarthmore.edu), click on the hexagram looking icon, check the published box, and save ( two steps:`disk` icon then `commit` button)
+**third /** when ready to publish, go back to your post on [prose.io/#swat-ds/ds.swarthmore.edu](http://prose.io/#swat-ds/ds.swarthmore.edu), click on the third icon (striped) in the side bar, check the published box, and save ( two steps:`disk` icon then `commit` button)
 
 
